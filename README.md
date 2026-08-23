@@ -1,16 +1,19 @@
-## Hi there 👋
+# ¡Hola! Soy Isaias 👋
 
-<!--
-**moonmaker-io/moonmaker-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profesional de IT con un grado de Ingeniería en Sistemas, enfocado en **Arquitectura Cloud**, **Infraestructura Serverless** 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Stack & Tecnologías
+* **Cloud & DevOps:** AWS (Lambda, Step Functions, DynamoDB, SQS, Cognito, WAF), Google Cloud, Docker, Git.
+* **Lenguajes & Backend:** Python (`boto3`, FastAPI), SQL, Bash.
+* **Redes & Seguridad:** IAM, VPC, CloudWatch, Principios de Seguridad Perimetral.
+
+---
+
+### 📌 Proyectos Destacados
+* [AWS Serverless E-Commerce Pipeline](https://github.com/moonmaker-io/aws-serverless-ecommerce-pipeline) — Arquitectura desacoplada, resiliente y de alta disponibilidad orquestada con Step Functions y Lambdas.
+
+---
+
+📫 **Contacto:** [LinkedIn](https://www.linkedin.com/in/ing-isaias-rodriguez/)
