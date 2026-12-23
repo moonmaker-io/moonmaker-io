@@ -31,5 +31,5 @@ Profesional de IT con grado de Ingeniería en Sistemas, enfocado en Arquitectura
 
 ### 📫 Contacto
 
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** https://www.linkedin.com/in/ing-isaias-rodriguez/
 * **Correo:** Ing.Isaias.Rodriguez@outlook.com
