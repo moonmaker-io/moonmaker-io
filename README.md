@@ -9,7 +9,7 @@ Profesional de IT con grado de Ingeniería en Sistemas, enfocado en Arquitectura
 
 | Solutions Architect – Associate | AI Practitioner | Cloud Practitioner |
 | :---: | :---: | :---: |
-| <a href="https://www.credly.com/badges/fd18346d-ce3a-4d5b-813b-b0ed5f11e448/public_url"><img src="./saa.png" width="110" alt="AWS SAA-C03"></a> | <a href="https://credly.com](https://www.credly.com/badges/bc663bd5-7e4d-4ce5-b1ed-639179d4cea9/public_url"><img src="./aif.png" width="110" alt="AWS AIF-C01"></a> | <a href="https://www.credly.com/badges/6ccc3422-2c20-45a1-8175-47718861bf5c/public_url"><img src="./clf.png" width="110" alt="AWS CLF-C02"></a> |
+| <a href="https://www.credly.com/badges/fd18346d-ce3a-4d5b-813b-b0ed5f11e448/public_url"><img src="./saa.png" width="110" alt="AWS SAA-C03"></a> | <a href="https://www.credly.com/badges/bc663bd5-7e4d-4ce5-b1ed-639179d4cea9/public_url"><img src="./aif.png" width="110" alt="AWS AIF-C01"></a> | <a href="https://www.credly.com/badges/6ccc3422-2c20-45a1-8175-47718861bf5c/public_url"><img src="./clf.png" width="110" alt="AWS CLF-C02"></a> |
 
 
 ---
