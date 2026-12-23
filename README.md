@@ -10,6 +10,13 @@ Profesional de IT con un grado de Ingeniería en Sistemas, enfocado en **Arquite
 * **Redes & Seguridad:** IAM, VPC, CloudWatch, Principios de Seguridad Perimetral.
 
 ---
+🏆 Certificaciones AWS (Haz clic para verificar)
+
+
+Solutions Architect – Associate	AI Practitioner	Cloud Practitioner		
+
+🏆 Certificaciones AWS (Haz clic para verificar)
+---
 
 ### 📌 Proyectos Destacados
 * [AWS Serverless E-Commerce Pipeline](https://github.com/moonmaker-io/aws-serverless-ecommerce-pipeline) — Arquitectura desacoplada, resiliente y de alta disponibilidad orquestada con Step Functions y Lambdas.
