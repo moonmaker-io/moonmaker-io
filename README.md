@@ -9,7 +9,8 @@ Profesional de IT con grado de Ingeniería en Sistemas, enfocado en Arquitectura
 
 | Solutions Architect – Associate | AI Practitioner | Cloud Practitioner |
 | :---: | :---: | :---: |
-| [![AWS SAA-C03](./saa.png)](https://credly.com) | [![AWS AIF-C01](./aif.png)](https://credly.com) | [![AWS CLF-C02](./clf.png)](https://credly.com) |
+| <a href="https://credly.com"><img src="./saa.png" width="110" alt="AWS SAA-C03"></a> | <a href="https://credly.com"><img src="./aif.png" width="110" alt="AWS AIF-C01"></a> | <a href="https://credly.com"><img src="./clf.png" width="110" alt="AWS CLF-C02"></a> |
+
 
 ---
 
